@@ -1,6 +1,6 @@
 {
   "name": "iridic",
-  "version": "0.7.0",
+  "version": "0.7.1",
   "description": "Zero-VDOM 4-Plane WebGPU, Three.js, Canvas2D & WASM SIMD128 UI runtime for Web and Electron.",
   "type": "module",
   "sideEffects": false,
